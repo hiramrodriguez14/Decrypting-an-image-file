@@ -6,7 +6,9 @@ project(pp2)
 
 set(CMAKE_C_STANDARD 11)
 
+find_package(Threads REQUIRED)
+
 add_executable(${CMAKE_PROJECT_NAME}
    src/main.c)
 
-target_link_libraries(${CMAKE_PROJECT_NAME} m)
+target_link_libraries(${CMAKE_PROJECT_NAME} m Threads::Threads)
